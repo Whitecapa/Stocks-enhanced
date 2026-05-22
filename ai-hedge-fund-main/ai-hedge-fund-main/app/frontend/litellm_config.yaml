@@ -1,0 +1,33 @@
+model_list:
+  - model_name: balanced-llm
+    litellm_params:
+      model: groq/llama3-70b-8192
+      api_key: "os.environ/VITE_GROQ_KEY"
+      rpm: 30
+  
+  - model_name: balanced-llm
+    litellm_params:
+      model: gemini/gemini-1.5-flash
+      api_key: "os.environ/GEMINI_KEY_1"
+      # Si tienes proxies específicos, se añaden aquí
+  
+  - model_name: balanced-llm
+    litellm_params:
+      model: gemini/gemini-1.5-flash
+      api_key: "os.environ/GEMINI_KEY_2"
+
+  - model_name: balanced-llm
+    litellm_params:
+      model: gemini/gemini-1.5-flash
+      api_key: "os.environ/GEMINI_KEY_3"
+
+  - model_name: balanced-llm
+    litellm_params:
+      model: gemini/gemini-1.5-flash
+      api_key: "os.environ/GEMINI_KEY_4"
+
+router_settings:
+  routing_strategy: round-robin
+  retry_after_429: true
+  num_retries: 5
+  fallbacks: [{"balanced-llm": ["balanced-llm"]}] # Reintento interno

@@ -1,0 +1,777 @@
+{
+  "metadata": {
+    "timestamp": "2026-05-21T20:16:35.614Z",
+    "model": "groq/llama-3.3-70b-versatile",
+    "totalTickers": 49
+  },
+  "summary": {
+    "successRate": "18.4%",
+    "ok": 9,
+    "errors": 40,
+    "coherenceOk": 9,
+    "coherenceFails": 0,
+    "coherencePassRate": "100.0%",
+    "avgLatencyMs": 2369,
+    "avgConfidence": 80.4,
+    "totalTokensIn": 4755,
+    "totalTokensOut": 7898,
+    "totalTokens": 12653,
+    "estimatedGroqTPDUsed": "12.7% of 100K daily"
+  },
+  "verdictDistribution": {
+    "COMPRA": 9,
+    "VENTA": 0,
+    "MANTENER": 0,
+    "OTHER": 0
+  },
+  "riskDistribution": {
+    "Bajo": 2,
+    "Medio": 7,
+    "Alto": 0
+  },
+  "coherenceFailures": [],
+  "errors": [
+    {
+      "ticker": "NVDA",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=8s"
+    },
+    {
+      "ticker": "META",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "BRKB",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "JPM",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "V",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "JNJ",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=3s"
+    },
+    {
+      "ticker": "WMT",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=3s"
+    },
+    {
+      "ticker": "XOM",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=6s"
+    },
+    {
+      "ticker": "MA",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=3s"
+    },
+    {
+      "ticker": "PG",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=3s"
+    },
+    {
+      "ticker": "HD",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=10s"
+    },
+    {
+      "ticker": "BAC",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=7s"
+    },
+    {
+      "ticker": "NFLX",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=7s"
+    },
+    {
+      "ticker": "PYPL",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=6s"
+    },
+    {
+      "ticker": "INTC",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=7s"
+    },
+    {
+      "ticker": "AMD",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=4s"
+    },
+    {
+      "ticker": "CRM",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=4s"
+    },
+    {
+      "ticker": "ORCL",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=7s"
+    },
+    {
+      "ticker": "ADBE",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=4s"
+    },
+    {
+      "ticker": "NU",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=4s"
+    },
+    {
+      "ticker": "MELI",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=4s"
+    },
+    {
+      "ticker": "PBR",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=1s"
+    },
+    {
+      "ticker": "ITUB",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=1s"
+    },
+    {
+      "ticker": "VALE",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=1s"
+    },
+    {
+      "ticker": "BTC",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=8s"
+    },
+    {
+      "ticker": "ETH",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=2s"
+    },
+    {
+      "ticker": "BNB",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=8s"
+    },
+    {
+      "ticker": "QQQ",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "GLD",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=2s"
+    },
+    {
+      "ticker": "TLT",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "VTI",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "ASML",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "SAP",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=9s"
+    },
+    {
+      "ticker": "TSM",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=6s"
+    },
+    {
+      "ticker": "BABA",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=6s"
+    },
+    {
+      "ticker": "PDD",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=9s"
+    },
+    {
+      "ticker": "SHOP",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=3s"
+    },
+    {
+      "ticker": "SPOT",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=5s"
+    },
+    {
+      "ticker": "UBER",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=2s"
+    },
+    {
+      "ticker": "PLTR",
+      "status": "RATE_LIMITED",
+      "error": "429 retry-after=3s"
+    }
+  ],
+  "results": [
+    {
+      "index": 1,
+      "ticker": "AAPL",
+      "name": "Apple Inc",
+      "price": 189,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 80,
+      "bullPct": 22,
+      "bearPct": -10,
+      "rsi": 60,
+      "riskLevel": "Medio",
+      "sentiment": "Positivo",
+      "macd": "alcista",
+      "tokensIn": 528,
+      "tokensOut": 750,
+      "latencyMs": 2045,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 2,
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "price": 415,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 82,
+      "bullPct": 25,
+      "bearPct": -10,
+      "rsi": 60,
+      "riskLevel": "Bajo",
+      "sentiment": "Muy Positivo",
+      "macd": "alcista",
+      "tokensIn": 527,
+      "tokensOut": 992,
+      "latencyMs": 2955,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 3,
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "price": 175,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 80,
+      "bullPct": 22,
+      "bearPct": -10,
+      "rsi": 60,
+      "riskLevel": "Medio",
+      "sentiment": "Positivo",
+      "macd": "alcista",
+      "tokensIn": 529,
+      "tokensOut": 950,
+      "latencyMs": 2630,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 4,
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": 186,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 82,
+      "bullPct": 25,
+      "bearPct": -10,
+      "rsi": 60,
+      "riskLevel": "Medio",
+      "sentiment": "Positivo",
+      "macd": "alcista",
+      "tokensIn": 527,
+      "tokensOut": 826,
+      "latencyMs": 2297,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 5,
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": 178,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 80,
+      "bullPct": 22,
+      "bearPct": -10,
+      "rsi": 60,
+      "riskLevel": "Medio",
+      "sentiment": "Positivo",
+      "macd": "alcista",
+      "tokensIn": 528,
+      "tokensOut": 775,
+      "latencyMs": 2118,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 6,
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 1100,
+      "status": "RATE_LIMITED",
+      "latencyMs": 256,
+      "error": "429 retry-after=8s"
+    },
+    {
+      "index": 7,
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "price": 478,
+      "status": "RATE_LIMITED",
+      "latencyMs": 136,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 8,
+      "ticker": "BRKB",
+      "name": "Berkshire Hathaway",
+      "price": 406,
+      "status": "RATE_LIMITED",
+      "latencyMs": 158,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 9,
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "price": 198,
+      "status": "RATE_LIMITED",
+      "latencyMs": 129,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 10,
+      "ticker": "V",
+      "name": "Visa",
+      "price": 275,
+      "status": "RATE_LIMITED",
+      "latencyMs": 146,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 11,
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "price": 147,
+      "status": "RATE_LIMITED",
+      "latencyMs": 144,
+      "error": "429 retry-after=3s"
+    },
+    {
+      "index": 12,
+      "ticker": "WMT",
+      "name": "Walmart",
+      "price": 68,
+      "status": "RATE_LIMITED",
+      "latencyMs": 126,
+      "error": "429 retry-after=3s"
+    },
+    {
+      "index": 13,
+      "ticker": "XOM",
+      "name": "ExxonMobil",
+      "price": 112,
+      "status": "RATE_LIMITED",
+      "latencyMs": 186,
+      "error": "429 retry-after=6s"
+    },
+    {
+      "index": 14,
+      "ticker": "MA",
+      "name": "Mastercard",
+      "price": 462,
+      "status": "RATE_LIMITED",
+      "latencyMs": 129,
+      "error": "429 retry-after=3s"
+    },
+    {
+      "index": 15,
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "price": 162,
+      "status": "RATE_LIMITED",
+      "latencyMs": 163,
+      "error": "429 retry-after=3s"
+    },
+    {
+      "index": 16,
+      "ticker": "HD",
+      "name": "Home Depot",
+      "price": 338,
+      "status": "RATE_LIMITED",
+      "latencyMs": 145,
+      "error": "429 retry-after=10s"
+    },
+    {
+      "index": 17,
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "price": 38,
+      "status": "RATE_LIMITED",
+      "latencyMs": 130,
+      "error": "429 retry-after=7s"
+    },
+    {
+      "index": 18,
+      "ticker": "DIS",
+      "name": "Walt Disney",
+      "price": 102,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 80,
+      "bullPct": 22,
+      "bearPct": -10,
+      "rsi": 60,
+      "riskLevel": "Medio",
+      "sentiment": "Positivo",
+      "macd": "alcista",
+      "tokensIn": 528,
+      "tokensOut": 977,
+      "latencyMs": 2487,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 19,
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "price": 622,
+      "status": "RATE_LIMITED",
+      "latencyMs": 127,
+      "error": "429 retry-after=7s"
+    },
+    {
+      "index": 20,
+      "ticker": "PYPL",
+      "name": "PayPal",
+      "price": 62,
+      "status": "RATE_LIMITED",
+      "latencyMs": 233,
+      "error": "429 retry-after=6s"
+    },
+    {
+      "index": 21,
+      "ticker": "INTC",
+      "name": "Intel",
+      "price": 21,
+      "status": "RATE_LIMITED",
+      "latencyMs": 239,
+      "error": "429 retry-after=7s"
+    },
+    {
+      "index": 22,
+      "ticker": "AMD",
+      "name": "AMD",
+      "price": 158,
+      "status": "RATE_LIMITED",
+      "latencyMs": 236,
+      "error": "429 retry-after=4s"
+    },
+    {
+      "index": 23,
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "price": 278,
+      "status": "RATE_LIMITED",
+      "latencyMs": 152,
+      "error": "429 retry-after=4s"
+    },
+    {
+      "index": 24,
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "price": 122,
+      "status": "RATE_LIMITED",
+      "latencyMs": 247,
+      "error": "429 retry-after=7s"
+    },
+    {
+      "index": 25,
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "price": 383,
+      "status": "RATE_LIMITED",
+      "latencyMs": 246,
+      "error": "429 retry-after=4s"
+    },
+    {
+      "index": 26,
+      "ticker": "NU",
+      "name": "Nubank",
+      "price": 14.5,
+      "status": "RATE_LIMITED",
+      "latencyMs": 145,
+      "error": "429 retry-after=4s"
+    },
+    {
+      "index": 27,
+      "ticker": "MELI",
+      "name": "MercadoLibre",
+      "price": 2050,
+      "status": "RATE_LIMITED",
+      "latencyMs": 151,
+      "error": "429 retry-after=4s"
+    },
+    {
+      "index": 28,
+      "ticker": "PBR",
+      "name": "Petrobras",
+      "price": 15.2,
+      "status": "RATE_LIMITED",
+      "latencyMs": 150,
+      "error": "429 retry-after=1s"
+    },
+    {
+      "index": 29,
+      "ticker": "ITUB",
+      "name": "Itau Unibanco",
+      "price": 7.8,
+      "status": "RATE_LIMITED",
+      "latencyMs": 142,
+      "error": "429 retry-after=1s"
+    },
+    {
+      "index": 30,
+      "ticker": "VALE",
+      "name": "Vale",
+      "price": 11.4,
+      "status": "RATE_LIMITED",
+      "latencyMs": 151,
+      "error": "429 retry-after=1s"
+    },
+    {
+      "index": 31,
+      "ticker": "BTC",
+      "name": "Bitcoin",
+      "price": 68000,
+      "status": "RATE_LIMITED",
+      "latencyMs": 152,
+      "error": "429 retry-after=8s"
+    },
+    {
+      "index": 32,
+      "ticker": "ETH",
+      "name": "Ethereum",
+      "price": 3200,
+      "status": "RATE_LIMITED",
+      "latencyMs": 150,
+      "error": "429 retry-after=2s"
+    },
+    {
+      "index": 33,
+      "ticker": "BNB",
+      "name": "BNB",
+      "price": 580,
+      "status": "RATE_LIMITED",
+      "latencyMs": 148,
+      "error": "429 retry-after=8s"
+    },
+    {
+      "index": 34,
+      "ticker": "SOL",
+      "name": "Solana",
+      "price": 172,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 80,
+      "bullPct": 22,
+      "bearPct": -10,
+      "rsi": 60,
+      "riskLevel": "Medio",
+      "sentiment": "Positivo",
+      "macd": "alcista",
+      "tokensIn": 527,
+      "tokensOut": 767,
+      "latencyMs": 1924,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 35,
+      "ticker": "SPY",
+      "name": "S&P 500 ETF",
+      "price": 528,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 82,
+      "bullPct": 25,
+      "bearPct": -10,
+      "rsi": 60,
+      "riskLevel": "Bajo",
+      "sentiment": "Muy Positivo",
+      "macd": "alcista",
+      "tokensIn": 531,
+      "tokensOut": 975,
+      "latencyMs": 2747,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 36,
+      "ticker": "QQQ",
+      "name": "Nasdaq 100 ETF",
+      "price": 446,
+      "status": "RATE_LIMITED",
+      "latencyMs": 212,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 37,
+      "ticker": "GLD",
+      "name": "Gold ETF",
+      "price": 228,
+      "status": "RATE_LIMITED",
+      "latencyMs": 212,
+      "error": "429 retry-after=2s"
+    },
+    {
+      "index": 38,
+      "ticker": "TLT",
+      "name": "Treasury Bonds ETF",
+      "price": 92,
+      "status": "RATE_LIMITED",
+      "latencyMs": 248,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 39,
+      "ticker": "VTI",
+      "name": "Total Market ETF",
+      "price": 245,
+      "status": "RATE_LIMITED",
+      "latencyMs": 237,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 40,
+      "ticker": "ASML",
+      "name": "ASML Holding",
+      "price": 798,
+      "status": "RATE_LIMITED",
+      "latencyMs": 146,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 41,
+      "ticker": "SAP",
+      "name": "SAP SE",
+      "price": 218,
+      "status": "RATE_LIMITED",
+      "latencyMs": 142,
+      "error": "429 retry-after=9s"
+    },
+    {
+      "index": 42,
+      "ticker": "NVO",
+      "name": "Novo Nordisk",
+      "price": 98,
+      "status": "OK",
+      "verdict": "COMPRA",
+      "confidence": 78,
+      "bullPct": 20,
+      "bearPct": -12,
+      "rsi": 55,
+      "riskLevel": "Medio",
+      "sentiment": "Positivo",
+      "macd": "alcista",
+      "tokensIn": 530,
+      "tokensOut": 886,
+      "latencyMs": 2119,
+      "coherenceOk": true,
+      "coherenceIssues": []
+    },
+    {
+      "index": 43,
+      "ticker": "TSM",
+      "name": "TSMC",
+      "price": 172,
+      "status": "RATE_LIMITED",
+      "latencyMs": 150,
+      "error": "429 retry-after=6s"
+    },
+    {
+      "index": 44,
+      "ticker": "BABA",
+      "name": "Alibaba",
+      "price": 88,
+      "status": "RATE_LIMITED",
+      "latencyMs": 144,
+      "error": "429 retry-after=6s"
+    },
+    {
+      "index": 45,
+      "ticker": "PDD",
+      "name": "PDD Holdings",
+      "price": 142,
+      "status": "RATE_LIMITED",
+      "latencyMs": 153,
+      "error": "429 retry-after=9s"
+    },
+    {
+      "index": 46,
+      "ticker": "SHOP",
+      "name": "Shopify",
+      "price": 72,
+      "status": "RATE_LIMITED",
+      "latencyMs": 213,
+      "error": "429 retry-after=3s"
+    },
+    {
+      "index": 47,
+      "ticker": "SPOT",
+      "name": "Spotify",
+      "price": 302,
+      "status": "RATE_LIMITED",
+      "latencyMs": 152,
+      "error": "429 retry-after=5s"
+    },
+    {
+      "index": 48,
+      "ticker": "UBER",
+      "name": "Uber",
+      "price": 78,
+      "status": "RATE_LIMITED",
+      "latencyMs": 214,
+      "error": "429 retry-after=2s"
+    },
+    {
+      "index": 49,
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "price": 22,
+      "status": "RATE_LIMITED",
+      "latencyMs": 214,
+      "error": "429 retry-after=3s"
+    }
+  ]
+}

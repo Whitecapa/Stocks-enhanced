@@ -1,0 +1,15 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+[[redirects]]
+  from = "/yahoo-finance/*"
+  to = "https://query1.finance.yahoo.com/:splat"
+  status = 200
+  force = true
+  headers = {X-From = "Predistox"}
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
